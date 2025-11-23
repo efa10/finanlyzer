@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "finanalyzer-477615",
+  "private_key_id": "8f6f4345bbe96e9b186ccdc6939c76ac40dca381",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDBiuHXz8Ll9a/S\nXplSTmhT3a7VoT9/oUToF02XSgRDLjs9X2aIYmHbboG0Iv/+W0uChD5mcjPqYneg\nxJOIVbBJJ54OO0D39HxXp+REDERxRAddMMpoML0t3o2rIl9No7/kuNGHxwu0mf+Q\nUZrxvsmBvXwwQSeS3lNiictvy7CFZ8S2Fk5I50ctmP3JWfylE+U6r40H6Xd9SiPe\nu5FZnr26kDOGTJz9gnZrAYiYLEwu+hoJcFq/IHEGBAXMv+x2o9xaY9u5w7DiAWO1\nJF9XJmeSIBEaUvea/+a1aKDwSP5KgDTaNGlTZAam3+RXL14KDDovPmcAOszufJIr\nvFHGLbfhAgMBAAECggEAEPCvRlS2xip8PnFNwbS/sHGDm0q/FFSBA8CAZ9jQaTHr\nePp37sGPt6VjQGlc1z5V7GFXVd+ymBYQyvdRw3nekXSggrXggKN7W6/EDMm3FuPh\nsiAyYy667EAhzcQXK+REiEg9/MCpD2B4TEE8SuMMX6j+bPnS9Sm1Cjet4QXm2DI/\nPuLqjnPcWgW3to8qZ47GTiFPWQjhARjNFfedABlrLibpstImpzkrQhKYY6+bKix9\nz/b91YnQd2iVWfmlnK6g8SA4bDw/OqyC57I4kf5lDR2kre4qqYOrI4mU3UYv0I6M\nhSIjVQc3iw5Ko5bL3WZxLQBWeaBr7lFMwB6UphFJjQKBgQDh3a2xmBfy2A99kHEG\n3L8CcT5QApYFICowqASKL9lqOmxhzVRt9CVQf5k2KvEySb+s47X0lmD9Y/sD8LjK\n8BJjJ1CZT0VJaDgHnw/7K3SAuEU4wZivRvggsFnMn4S6qOuriVUfvOzLbUmCq2h8\n+mXgFL5BcPwzzYIDrE6PgcZjnQKBgQDbXTc42fu7eciSm6fnkc9XYgtRsNKxH6WJ\nhYUZ8TgQiyXYaAgET3jRj50B8BfF8q0+rhDPCOM+Viz9Dy7sq76CWR/589dn9YIb\nWsS02W9hi5nxMLEQCFNjvRtliv5Mrgx+h64Y5t91OtJ0MnfsG+uLhVoGHtGinOP4\num9jEW38FQKBgQDI32rzb+2Ulx0nsccjsDzcAjTF2ZbsVg/PmA35i9aTSARN8tus\nsh5heimbaBN8guRJ8XZIYVk+4aVDetoN+faQYk2nGz3mrB5wgMEowxvownklod+V\nuss/3zbt6cyUaVi3BPtEr7P0s2xWHvVdeSATar9N2hsiQxnnBF4V+PekbQKBgQCE\nfBbm+hgkERhHG0VcAV8lWmyVqOKG4SMcHIzXryz6KN/xhFsbJ1hD0KW1zui8v6VM\nTtqN/8MnGerP54SiodNMbEF4t4FoIwmyNa7JvuybEDIoTg0SLsUWXtcWC80sSI35\nOT63gXCCH8WNMhHlgrNOr3pAagqYWIMC7K5rOdKgRQKBgH+BXE3hFs0N+B1Vqysy\nWHzVqzVCEKwL3FXf7KJIK59W5uRObl9JR3E6/20U8mU5pBaIL57hYGsm4UHEkCOd\ntdoOxO4KHb0aW7kLA4JyLkZ2uABUfEP6/aVlSQZsRRQ7vxIAIU0e9RMeAf/u99M+\nmOa3cWe0FVCOPKYrmZKpGNYD\n-----END PRIVATE KEY-----\n",
+  "client_email": "vertex-ai-flask-analyzer@finanalyzer-477615.iam.gserviceaccount.com",
+  "client_id": "110528925472067292029",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vertex-ai-flask-analyzer%40finanalyzer-477615.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

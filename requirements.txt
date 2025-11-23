@@ -1,0 +1,12 @@
+Flask
+python-dotenv
+fpdf2
+pandas
+matplotlib
+PyMuPDF
+pdfplumber
+pytesseract
+Pillow
+google-cloud-aiplatform
+plotly
+seaborn

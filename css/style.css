@@ -1,0 +1,86 @@
+/* Enhanced Dashboard Styles */
+.dashboard-card {
+  background: linear-gradient(135deg, var(--nude-card) 0%, #f8f9fa 100%);
+  border: 1px solid rgba(197, 168, 144, 0.3);
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(58, 47, 42, 0.1);
+}
+
+.kpi-highlight {
+  background: linear-gradient(135deg, #C5A890 0%, #D9C7B6 100%);
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.summary-box {
+  background: var(--nude-bg);
+  border-left: 4px solid var(--nude-accent2);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+/* Professional button styles */
+.btn-professional {
+  background: linear-gradient(135deg, var(--nude-accent2) 0%, #b8987a 100%);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-professional:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(197, 168, 144, 0.3);
+  color: white;
+}
+
+/* DEFAULT BACKGROUND (Light Fallback) */
+body {
+  background-color: #f7f7f8;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* When bg-clean class is applied to body → Apply BACKGROUND IMAGES */
+body.bg-clean {
+  background-image: 
+      url("../images/background.jpg"),                        /* LOCAL image */
+      url("https://i.postimg.cc/3x7J5tK2/financial-controls.jpg"); /* ONLINE fallback */
+}
+
+/* Finance Analysis Dashboard Banner */
+.finance-banner {
+  width: 100%;
+  height: 250px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+
+  background-image: 
+      url("../images/dashboard_bg.svg"), 
+      url("https://i.ibb.co/XY7H7td/finance-analysis.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
